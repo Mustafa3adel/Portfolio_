@@ -1,0 +1,1371 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description" content="Mustafa Adel's Personal Portfolio" />
+    <title>Personal Portfolio</title>
+    <link rel="stylesheet" href="src/main.css" />
+    <link
+      rel="shortcut icon"
+      href="https://i.postimg.cc/9fqYVvxh/logo.png"
+      type="image/x-icon"
+    />
+    <script src="https://cdn.lordicon.com/lordicon.js"></script>
+  </head>
+  <body>
+    <main>
+      <aside class="sidebar" data-sidebar>
+        <div class="sidebar-info">
+          <figure class="avatar-box">
+            <img src="Logo90000.png" alt="Logo90000" alt="avatar" width="80" />
+          </figure>
+
+          <div class="info-content">
+            <h1 class="name" title="Mustafa Adel">Mustafa Adel</h1>
+            <p class="title">Data Analyst | Graphic Design | Translator</p>
+          </div>
+
+          <button class="info-more-btn" data-sidebar-btn>
+            <span>Show Contacts</span>
+            <ion-icon name="chevron-down"></ion-icon>
+          </button>
+        </div>
+
+        <div class="sidebar-info-more">
+          <div class="separator"></div>
+
+          <ul class="contacts-list">
+            <li class="contact-item">
+              <div class="icon-box">
+                <lord-icon
+                  src="https://cdn.lordicon.com/ozlkyfxg.json"
+                  trigger="hover"
+                  colors="primary:#ffdb70,secondary:#ffdb70"
+                  style="width: 100%; height: 100%"
+                >
+                </lord-icon>
+              </div>
+
+              <div class="contact-info">
+                <p class="contact-title">Email</p>
+
+                <a href="mailto:mustafa3adel2070@gmail.com" class="contact-link"
+                  >mustafa3adel@gmail.com</a
+                >
+              </div>
+            </li>
+
+            <li class="contact-item">
+              <div class="icon-box">
+                <lord-icon
+                  src="https://cdn.lordicon.com/dnphlhar.json"
+                  trigger="hover"
+                  colors="primary:#ffdb70,secondary:#ffdb70"
+                  style="width: 100%; height: 100%"
+                >
+                </lord-icon>
+              </div>
+
+              <div class="contact-info">
+                <p class="contact-title">Phone</p>
+
+                <a href="tel:+201555911954" class="contact-link"
+                  >+20 (15) 55-911954</a
+                >
+              </div>
+            </li>
+
+            <!--   <li class="contact-item">
+              <div class="icon-box">
+                <lord-icon
+                  src="https://cdn.lordicon.com/uphbloed.json"
+                  trigger="hover"
+                  colors="primary:#ffdb70,secondary:#ffdb70"
+                  style="width: 100%; height: 100%"
+                >
+                </lord-icon>
+              </div>
+
+            <div class="contact-info">
+                <p class="contact-title">Birthday</p>
+
+                <time datetime="1982-06-23">April 19, 2006</time>
+              </div>
+            </li>-->
+
+            <li class="contact-item">
+              <div class="icon-box">
+                <lord-icon
+                  src="https://cdn.lordicon.com/onmwuuox.json"
+                  trigger="hover"
+                  colors="primary:#ffdb70,secondary:#ffdb70"
+                  style="width: 70px; height: 70px"
+                >
+                </lord-icon>
+              </div>
+
+              <div class="contact-info">
+                <p class="contact-title">Location</p>
+
+                <address>Giza, Egypt</address>
+              </div>
+            </li>
+
+           <li class="contact-item">
+  <div class="icon-box">
+    <lord-icon
+          src="https://cdn.lordicon.com/gejrxhkx.json"
+    trigger="morph"
+    state="morph-close"
+    colors="primary:#e8e230,secondary:#918d10"
+      style="width: 50px; height: 50px"
+    ></lord-icon>
+  </div>
+  <div class="contact-info">
+    <p class="contact-title">CV</p>
+    <a href="src/Mustafa Adel-CV.pdf" download class="contact-link">
+      Download CV
+    </a>
+  </div>
+</li>
+          </ul>
+
+          <div class="separator"></div>
+
+          <ul class="social-list">
+            <li class="social-item">
+              <a
+                target="_blank"
+                href="https://github.com/Mustafa3adel"
+                class="social-link"
+                aria-label="Github"
+                ><ion-icon name="logo-github"></ion-icon
+              ></a>
+            </li>
+            <li class="social-item">
+              <a
+                target="_blank"
+                href="https://www.facebook.com/mustafa.adel.3859"
+                class="social-link"
+                aria-label="Facebook"
+                ><ion-icon name="logo-facebook"></ion-icon
+              ></a>
+            </li>
+
+            <li class="social-item">
+  <a
+    target="_blank"
+    href="https://www.linkedin.com/in/mustafa3adel"
+    class="social-link"
+    aria-label="LinkedIn"
+  >
+    <ion-icon name="logo-linkedin"></ion-icon>
+  </a>
+</li>
+            <li class="social-item">
+              <a
+                target="_blank"
+                href="https://www.instagram.com/mustafa.__.3adel/"
+                class="social-link"
+                aria-label="Instagram"
+                ><ion-icon name="logo-instagram"></ion-icon
+              ></a>
+            </li>
+          </ul>
+        </div>
+      </aside>
+
+      <div class="main-content">
+        <nav class="navbar">
+          <ul class="navbar-list">
+            <li class="navbar-item">
+              <button class="navbar-link active" data-nav-link>About</button>
+            </li>
+            <li class="navbar-item">
+              <button class="navbar-link" data-nav-link>Resume</button>
+            </li>
+            <li class="navbar-item">
+              <button class="navbar-link" data-nav-link>Portfolio</button>
+            </li>
+            <!-- <li class="navbar-item">
+              <button class="navbar-link" data-nav-link>Blog</button>
+            </li> -->
+            <li class="navbar-item">
+              <button class="navbar-link" data-nav-link>Contact</button>
+            </li>
+          </ul>
+          <label class="switch" for="toggle-btn" aria-label="toggle-btn">
+            <input
+              id="toggle-btn"
+              type="checkbox"
+              class="input__check toggle-btn"
+            />
+            <span class="slider"></span>
+          </label>
+        </nav>
+
+        <article class="about active" data-page="about">
+          <header>
+            <h2 class="h2 article-title">About me</h2>
+          </header>
+
+          <section class="about-text">
+            <!-- <p>
+              Creative and detail-oriented web Developer with a strong
+              foundation in front-end development, specializing in responsive
+              and user-friendly web solutions. Proficient in HTML, CSS,
+              JavaScript, and advanced CSS techniques such as custom grid
+              layouts and animations. With hands-on experience in projects like
+              Natours, Forkify, and Mapty, I demonstrate expertise in modern web
+              design trends, JS Liberies, and APIs.
+            </p>
+            <p>
+              My unique approach includes providing comprehensive after-sale
+              services to clients, ensuring lasting satisfaction and success.
+              Equipped with a business background and a certified graduate of
+              the Digital Egypt Youth Program, I excel at delivering innovative
+              solutions for freelance and enterprise clients.
+            </p> -->
+            <p>
+             A dedicated student at the Faculty of Al-Alsun, Ain Shams University, majoring in Spanish Language and Literature,
+              with a strong passion for graphic design, visual creativity, and data analysis. Skilled in blending linguistic expertise, creative design, and data-driven insights to produce innovative designs and actionable visualizations that effectively communicate ideas and meet clients' needs.
+            </p>
+          </section>
+
+          <section class="service">
+            <h3 class="h3 service-title">What I'm doing</h3>
+
+            <ul class="service-list">
+              <li class="service-item">
+                <div class="service-icon-box">
+                  <!-- <img
+                    src="https://i.postimg.cc/4389jZkP/icon-design.png"
+                    alt="icon"
+                    width="40"
+                  /> -->
+                  <lord-icon
+                    src="https://cdn.lordicon.com/yvjimpju.json"
+                    trigger="hover"
+                    colors="primary:#ffdb70,secondary:#f4dc9c"
+                    style="width: 50px; height: 50px"
+                  >
+                  </lord-icon>
+                </div>
+                <div class="service-content-box">
+                  <h4 class="h4 service-item-title">Data Analysis</h4>
+                  <p class="service-item-text">
+                    Data analysis using Power BI, SQL, and Excel to create interactive reports and dashboards that support data-driven decision-making.
+                  </p>
+                </div>
+              </li>
+
+              <li class="service-item">
+                <div class="service-icon-box">
+                  <!-- <img
+                    src="https://i.postimg.cc/ZqgqrqzG/icon-dev.png"
+                    alt="icon"
+                    width="40"
+                  /> -->
+                  <lord-icon
+                   src="https://cdn.lordicon.com/jectmwqf.json"
+    trigger="hover"
+                    colors="primary:#ffdb70,secondary:#f4dc9c"
+                    style="width: 50px; height: 50px"
+                  >
+                  </lord-icon>
+                </div>
+
+                <div class="service-content-box">
+                  <h4 class="h4 service-item-title">Graphic Design</h4>
+                  <p class="service-item-text">
+                  Professional and modern designs including logos, social media posts, branding,
+                    and brochures with high quality and creative ideas.                  </p>
+                </div>
+              </li>
+
+              <li class="service-item">
+                <div class="service-icon-box">
+                  <lord-icon
+                   src="https://cdn.lordicon.com/rpviwvwn.json"
+    trigger="hover"
+                    colors="primary:#ffdb70,secondary:#f4dc9c"
+                    style="width: 50px; height: 50px"
+                  >
+                  </lord-icon>
+                </div>
+
+                <div class="service-content-box">
+                  <h4 class="h4 service-item-title">Translation (Arabic ↔ English ↔ Spanish)</h4>
+                  <p class="service-item-text">
+                    Accurate translation between Arabic, English, and Spanish, maintaining meaning and proper context.
+                  </p>
+                </div>
+              </li>
+
+              <!-- <li class="service-item">
+                <div class="service-icon-box">
+                  <img
+                    src="https://i.postimg.cc/0NL8zHpx/icon-photo.png"
+                    alt="icon"
+                    width="40"
+                 
+                  <lord-icon
+                    src="https://cdn.lordicon.com/xqdfobxg.json"
+                    trigger="hover"
+                    colors="primary:#ffdb70,secondary:#f4dc9c"
+                    style="width: 50px; height: 50px"
+                  >
+                  </lord-icon>
+                </div>
+
+                <div class="service-content-box">
+                  <h4 class="h4 service-item-title">Database Design</h4>
+                  <p class="service-item-text">
+                    I make high-quality Databases designs and development that
+                    suits your needs.
+                  </p>
+                </div>
+              </li>
+            </ul>
+               /> -->
+
+                  
+          </section>
+ <section class="testimonials">
+            <h3 class="h3 testimonials-title">Testimonials</h3>
+
+            <ul class="testimonials-list has-scrollbar">
+              <li class="testimonials-item">
+                <div class="content-card" data-testimonials-item>
+                  <figure class="testimonials-avatar-box">
+                    <img
+                      src="https://i.postimg.cc/zGDHfn3G/avatar-1.png"
+                      alt="avatar"
+                      data-testimonials-avatar
+                      width="60"
+                    />
+                  </figure>
+
+                  <h4
+                    class="h4 testimonials-item-title"
+                    data-testimonials-title
+                  >
+                    Daniel Lewis
+                  </h4>
+
+                  <div class="testimonials-text" data-testimonials-text>
+                    <p>
+                   Mustafa helped us develop a professional visual identity. His style is modern, clean, 
+                   and the designs were truly outstanding, receiving praise from both colleagues and clients. 
+                   He clearly understands the client’s needs and delivers high-quality work.
+                    </p>
+                  </div>
+                </div>
+              </li>
+
+              <li class="testimonials-item">
+                <div class="content-card" data-testimonials-item>
+                  <figure class="testimonials-avatar-box">
+                    <img
+                      src="https://i.postimg.cc/DwY0yHtx/avatar-2.png"
+                      alt="avatar"
+                      data-testimonials-avatar
+                      width="60"
+                    />
+                  </figure>
+
+                  <h4
+                    class="h4 testimonials-item-title"
+                    data-testimonials-title
+                  >
+                    Jessica Miller
+                  </h4>
+
+                  <div class="testimonials-text" data-testimonials-text>
+                    <p>
+                      Working with Mustafa has been an excellent experience. I was impressed by his attention to detail 
+                      and his strong skills in both design and data analysis. The translations
+                       he provided were also accurate and helped us communicate more effectively with our audience.
+                    </p>
+                  </div>
+                </div>
+              </li>
+
+              <li class="testimonials-item">
+                <div class="content-card" data-testimonials-item>
+                  <figure class="testimonials-avatar-box">
+                    <img
+                      src="https://i.postimg.cc/fRFWhX9F/avatar-3.png"
+                      alt="avatar"
+                      data-testimonials-avatar
+                      width="60"
+                    />
+                  </figure>
+
+                  <h4
+                    class="h4 testimonials-item-title"
+                    data-testimonials-title
+                  >
+                    Emily Evans
+                  </h4>
+
+                  <div class="testimonials-text" data-testimonials-text>
+                    <p>
+                      I am very happy with the designs and reports Mustafa created for us.
+                       He combines creativity with precise analysis, which had a direct impact on our brand’s image. 
+                      Our clients frequently compliment the results.
+                    </p>
+                  </div>
+                </div>
+              </li>
+
+              <li class="testimonials-item">
+                <div class="content-card" data-testimonials-item>
+                  <figure class="testimonials-avatar-box">
+                    <img
+                      src="https://i.postimg.cc/zXv1Xv81/avatar-4.png"
+                      alt="avatar"
+                      data-testimonials-avatar
+                      width="60"
+                    />
+                  </figure>
+
+                  <h4
+                    class="h4 testimonials-item-title"
+                    data-testimonials-title
+                  >
+                    Henry Williams
+                  </h4>
+
+                  <div class="testimonials-text" data-testimonials-text>
+                    <p>
+                      I needed work that combined design with clear data analysis, 
+                      and Mustafa delivered it with great professionalism. The results were insightful and 
+                      helped us make data-driven decisions. 
+                      His translation work also made it much easier to engage with international clients.
+                    </p>
+                  </div>
+                </div>
+              </li>
+            </ul>
+          <div class="modal-container" data-modal-container>
+            <div class="overlay" data-overlay></div>
+
+            <section class="testimonials-modal">
+              <button class="modal-close-btn" data-modal-close-btn>
+                <ion-icon name="close-outline"></ion-icon>
+              </button>
+
+              <div class="modal-img-wrapper">
+                <figure class="modal-avatar-box">
+                  <img
+                    src="https://i.postimg.cc/zGDHfn3G/avatar-1.png"
+                    alt="Daniel Lewis"
+                    width="80"
+                    data-modal-img
+                  />
+                </figure>
+
+                <img
+                  src="https://i.postimg.cc/mZ00RwX7/icon-quote.png"
+                  alt="quote icon"
+                />
+              </div>
+
+              <div class="modal-content">
+                <h4 class="h3 modal-title" data-modal-title>Daniel Lewis</h4>
+                <time datetime="2023-06-14">14 June, 2023</time>
+
+                <div class="modal-text" data-modal-text>
+                  <p>
+                    Moh was hired to create a corporate identity. It's modern,
+                    clean and with a beautiful design that got a lot of praises
+                    from colleagues and visitors. We were very pleased with the
+                    work done. He has a lot of experience and is very concerned
+                    about the needs of client.
+                  </p>
+                </div>
+              </div>
+            </section>
+          </div>
+          </section>
+        </article>
+
+        <article class="resume" data-page="resume">
+          <header>
+            <h2 class="h2 article-title">Resume</h2>
+          </header>
+
+          <section class="timeline">
+            <div class="title-wrapper">
+              <div class="icon-box">
+                <ion-icon name="book-outline"></ion-icon>
+              </div>
+
+              <h3 class="h3">Education</h3>
+            </div>
+
+            <ol class="timeline-list">
+              <li class="timeline-item">
+                <h4 class="h4 timeline-item-title">
+                  Ain Shams University Bachelor of Languages<br />
+                  Major in Al-Alsun (Languages & Translation)
+                </h4>
+                <span>Oct 2024–Present
+                
+                </span>
+                <p class="timeline-text">
+                  During my academic journey at Ain Shams University – Faculty of Al-Alsun,
+                   I gained in-depth knowledge in languages, linguistics, and translation studies.
+                    I developed strong skills in comparative linguistics, grammar, and cultural studies, 
+                    along with advanced proficiency in English and Spanish. Additionally, 
+                    I explored specialized areas such as literary and technical translation, interpretation, 
+                    and applied linguistics. Beyond academic learning, I enhanced my research, problem-solving, 
+                    and communication abilities,enabling me to effectively bridge cultural 
+                    and linguistic gaps in both professional and academic contexts.
+                </p>
+              </li>
+
+              <!-- <li class="timeline-item">
+                <h4 class="h4 timeline-item-title">New York Academy of Art</h4>
+                <span>2006 - 2007</span>
+                <p class="timeline-text">
+                  I chose my master degree in technology. There I deepened my
+                  knowledge, enhanced my skills in the area and learnt how to
+                  increase my career prospects in a competitive job market.
+                </p>
+              </li>
+
+              <li class="timeline-item">
+                <h4 class="h4 timeline-item-title">
+                  High School of Art and Design
+                </h4>
+                <span>2003 - 2005</span>
+                <p class="timeline-text">
+                  There I learnt foundational courses and computer sciences
+                  fundamentals. In the institution, I chose my specialization in
+                  web-development that involves front-end and back-end
+                  technologies, user interface designs and content management
+                  systems.
+                </p>
+              </li> -->
+            </ol>
+          </section>
+
+          <section class="timeline">
+            <div class="title-wrapper">
+              <div class="icon-box">
+                <ion-icon name="book-outline"></ion-icon>
+              </div>
+
+              <h3 class="h3">Experience & Interships</h3>
+            </div>
+
+            <ol class="timeline-list">
+              <li class="timeline-item">
+                <h4 class="h4 timeline-item-title">
+                  Digital Egypt Pioneers Initiative – DEPI Data Analysis & Power BI
+                </h4>
+                <span>October 2024 – In Progress
+</span>
+                <p class="timeline-text">
+               Currently enrolled in the Digital Egypt Pioneers Initiative (DEPI) Data Analysis & Power BI program, 
+               gaining advanced skills in data analysis, data cleaning, visualization, 
+               and interactive dashboard development using Power BI and Tableau, 
+               as well as enhancing data-driven decision-making and data governance capabilities.
+                </p>
+              </li>
+
+              <li class="timeline-item">
+                <h4 class="h4 timeline-item-title">
+                  McKinsey.org – Forward Program
+                </h4>
+                <span>March 2025 – July 2025</span>
+                <p class="timeline-text">
+                 Completed the McKinsey Forward online learning program, gaining practical skills for the future of work.
+                  Learned and applied the McKinsey approach to problem-solving, enhanced communication 
+                  and influence skills, and developed adaptability and resilience.
+                </p>
+              </li>
+
+             <!--  <li class="timeline-item">
+                <h4 class="h4 timeline-item-title">
+                  CIB Entrepreneurship internship
+                </h4>
+                <span>July 2022- August 2022</span>
+                <p class="timeline-text">
+                  Completed the CIB Entrepreneurship Internship, gaining
+                  hands-on experience in business development, market analysis,
+                  financial planning, and strategic problem-solving, fostering a
+                  strong entrepreneurial mindset. -->
+                </p>
+              </li>
+            </ol>
+          </section>
+
+          <section class="skill">
+            <h3 class="h3 skills-title">My Skills</h3>
+
+            <ul class="skills-list content-card">
+              <li class="skills-item">
+                <div class="title-wrapper">
+                  <h5 class="h5">Power BI</h5>
+                  <data value="70">70%</data>
+                </div>
+
+                <div class="skills-progress-bg">
+                  <div class="skills-progress-fill" style="width: 70%"></div>
+                </div>
+              </li>
+
+              <li class="skills-item">
+                <div class="title-wrapper">
+                  <h5 class="h5">Office</h5>
+                  <data value="100">100%</data>
+                </div>
+
+                <div class="skills-progress-bg">
+                  <div class="skills-progress-fill" style="width: 100%"></div>
+                </div>
+              </li>
+
+              <li class="skills-item">
+                <div class="title-wrapper">
+                  <h5 class="h5">Python</h5>
+                  <data value="50">50%</data>
+                </div>
+
+                <div class="skills-progress-bg">
+                  <div class="skills-progress-fill" style="width: 50%"></div>
+                </div>
+              </li>
+
+              <li class="skills-item">
+                <div class="title-wrapper">
+                  <h5 class="h5">Adobe Creative Suite</h5>
+                  <data value="60">60%</data>
+                </div>
+
+                <div class="skills-progress-bg">
+                  <div class="skills-progress-fill" style="width: 60%"></div>
+                </div>
+              </li>
+            </ul>
+          </section>
+        </article>
+
+       
+
+              <li class="portfolio-item">
+                <article class="portfolio" data-page="portfolio">
+                  <header>
+                    <h2 class="h2 article-title">Portfolio</h2>
+                  </header>
+                  <section class="projects">
+                    <ul class="filter-list">
+              <li class="filter-item">
+                <button class="active" data-filter-btn>All</button>
+              </li>
+              <li class="filter-item">
+                <button data-filter-btn>Data Analysis</button>
+              </li>
+              <!-- <li class="filter-item">
+                <button data-filter-btn>Applications</button>
+              </li> -->
+              <li class="filter-item">
+                <button data-filter-btn>Design</button>
+              </li>
+            </ul>
+
+            <div class="filter-select-box">
+              <button class="filter-select" data-select>
+                <div class="select-value" data-select-value>
+                  Select Category
+                </div>
+
+                <div class="select-icon">
+                  <ion-icon name="chevron-down"></ion-icon>
+                </div>
+              </button>
+
+              <ul class="select-list">
+                <li class="select-item">
+                  <button data-select-item>All</button>
+                </li>
+                <li class="select-item">
+                  <button data-select-item>Data Analysis</button>
+                </li>
+                <!-- <li class="select-item">
+                  <button data-select-item>Applications</button>
+                </li> -->
+                <li class="select-item">
+                  <button data-select-item>Data Analysis</button>
+                </li>
+              </ul>
+            </div>
+            <ul class="project-list">
+              <li
+                class="project-item active"
+                data-filter-item
+                data-category="data analysis"
+              >
+                <a target="_blank" href="https://drive.google.com/file/d/1cbohdj78ovOVB_s4iAQ-euML3VwS6OJG/view?usp=drive_link">
+                  <figure class="project-img">
+                    <div class="project-item-icon-box">
+                      <ion-icon name="eye-outline"></ion-icon>
+                    </div>
+
+                    <img
+                      src="src/images/Projects/Dashboard.png"
+                      alt="Cortexa Landing Page"
+                      loading="lazy"
+                    />
+                  </figure>
+
+                  <h3 class="project-title">Clustered HR Data</h3>
+                  <p class="project-category">Data Analysis</p>
+                </a>
+              </li>
+              <li
+                class="project-item active"
+                data-filter-item
+                data-category="design"
+              >
+                <a target="_blank" href="https://cortexaa.netlify.app/">
+                  <figure class="project-img">
+                    <div class="project-item-icon-box">
+                      <ion-icon name="eye-outline"></ion-icon>
+                    </div>
+
+                    <img
+                      src="src/images/Projects/cortexa.png"
+                      alt="Cortexa Platform"
+                      loading="lazy"
+                    />
+                  </figure>
+
+                  <h3 class="project-title">Cortexa Platform</h3>
+                  <p class="project-category">design</p>
+                </a>
+              </li>
+              <li
+                class="project-item active"
+                data-filter-item
+                data-category="design"
+              >
+                <a
+                  target="_blank"
+                  href="https://elfawi-the-wild-oasis.netlify.app/"
+                >
+                  <figure class="project-img">
+                    <div class="project-item-icon-box">
+                      <ion-icon name="eye-outline"></ion-icon>
+                      <p class="demo-user">demo user</p>
+                      <p class="demo-user">demo@example.com</p>
+                      <p class="demo-user">password:demodemo</p>
+                    </div>
+                    <img
+                      src="src/images/Projects/the-wild-oasis.png"
+                      alt="the-wild-oasis"
+                      loading="lazy"
+                    />
+                  </figure>
+
+                  <h3 class="project-title">The-wild-oasis</h3>
+                  <p class="project-category">design</p>
+                </a>
+              </li>
+              <li
+                class="project-item active"
+                data-filter-item
+                data-category="design"
+              >
+                <a target="_blank" href="https://forkify-elfawi.netlify.app/">
+                  <figure class="project-img">
+                    <div class="project-item-icon-box">
+                      <ion-icon name="eye-outline"></ion-icon>
+                    </div>
+
+                    <img
+                      src="src/images/Projects/Forkify.png"
+                      alt="Forkify"
+                      loading="lazy"
+                    />
+                  </figure>
+
+                  <h3 class="project-title">Forkify</h3>
+                  <p class="project-category">design</p>
+                </a>
+              </li>
+              <li
+                class="project-item active"
+                data-filter-item
+                data-category="design"
+              >
+                <a
+                  target="_blank"
+                  href="https://elfawi-fast-pizza.netlify.app/"
+                >
+                  <figure class="project-img">
+                    <div class="project-item-icon-box">
+                      <ion-icon name="eye-outline"></ion-icon>
+                    </div>
+
+                    <img
+                      src="src/images/Projects/fast-pizza.png"
+                      alt="fast-pizza"
+                      loading="lazy"
+                    />
+                  </figure>
+
+                  <h3 class="project-title">fast-pizza</h3>
+                  <p class="project-category">design</p>
+                </a>
+              </li>
+              <li
+                class="project-item active"
+                data-filter-item
+                data-category="design"
+              >
+                <a
+                  target="_blank"
+                  href="https://elfawi-usepopcorn.netlify.app/"
+                >
+                  <figure class="project-img">
+                    <div class="project-item-icon-box">
+                      <ion-icon name="eye-outline"></ion-icon>
+                    </div>
+
+                    <img
+                      src="src/images/Projects/usePopcorn.png"
+                      alt="usePopcorn"
+                      loading="lazy"
+                    />
+                  </figure>
+
+                  <h3 class="project-title">usePopcorn</h3>
+                  <p class="project-category">design</p>
+                </a>
+              </li>
+              <li
+                class="project-item active"
+                data-filter-item
+                data-category="design"
+              >
+                <a
+                  target="_blank"
+                  href="https://elfawi-classy-weather.netlify.app/"
+                >
+                  <figure class="project-img">
+                    <div class="project-item-icon-box">
+                      <ion-icon name="eye-outline"></ion-icon>
+                    </div>
+
+                    <img
+                      src="src/images/Projects/classy-weather.png"
+                      alt="Classy Weather"
+                      loading="lazy"
+                    />
+                  </figure>
+
+                  <h3 class="project-title">Classy Weather</h3>
+                  <p class="project-category">design</p>
+                </a>
+              </li>
+              <li
+                class="project-item active"
+                data-filter-item
+                data-category="design data analysis"
+              >
+                <a target="_blank" href="https://shopeassy.netlify.app/">
+                  <figure class="project-img">
+                    <div class="project-item-icon-box">
+                      <ion-icon name="eye-outline"></ion-icon>
+                    </div>
+
+                    <img
+                      src="src/images/Projects/shopeasy.png"
+                      alt="Shop Easy"
+                      loading="lazy"
+                    />
+                  </figure>
+
+                  <h3 class="project-title">Shop Easy</h3>
+                  <p class="project-category">design</p>
+                </a>
+              </li>
+              <li
+                class="project-item active"
+                data-filter-item
+                data-category="design"
+              >
+                <a target="_blank" href="https://super-iphone.netlify.app/">
+                  <figure class="project-img">
+                    <div class="project-item-icon-box">
+                      <ion-icon name="eye-outline"></ion-icon>
+                    </div>
+
+                    <img
+                      src="src/images/Projects/Iphone-super-animations.png"
+                      alt="super-iphone"
+                      loading="lazy"
+                    />
+                  </figure>
+
+                  <h3 class="project-title">Iphone Landing Page</h3>
+                  <p class="project-category">design</p>
+                </a>
+              </li>
+              <li
+                class="project-item active"
+                data-filter-item
+                data-category="design"
+              >
+                <a
+                  target="_blank"
+                  href="https://elfawi.github.io/ClothingEcommerce/"
+                >
+                  <figure class="project-img">
+                    <div class="project-item-icon-box">
+                      <ion-icon name="eye-outline"></ion-icon>
+                    </div>
+
+                    <img
+                      src="src/images/Projects/ECommerce.png"
+                      alt="E-commerce"
+                      loading="lazy"
+                    />
+                  </figure>
+                  <h3 class="project-title">E-commerce</h3>
+                  <p class="project-category">design</p>
+                </a>
+              </li>
+              <li
+                class="project-item active"
+                data-filter-item
+                data-category="design"
+              >
+                <a target="_blank" href="https://natours-elfawi.netlify.app/">
+                  <figure class="project-img">
+                    <div class="project-item-icon-box">
+                      <ion-icon name="eye-outline"></ion-icon>
+                    </div>
+
+                    <img
+                      src="src/images/Projects/natours.png"
+                      alt="Natours"
+                      loading="lazy"
+                    />
+                  </figure>
+
+                  <h3 class="project-title">Natours</h3>
+                  <p class="project-category">design</p>
+                </a>
+              </li>
+
+              <li
+                class="project-item active"
+                data-filter-item
+                data-category="design"
+              >
+                <a target="_blank" href="https://mapty-elfawi.netlify.app/">
+                  <figure class="project-img">
+                    <div class="project-item-icon-box">
+                      <ion-icon name="eye-outline"></ion-icon>
+                    </div>
+
+                    <img
+                      src="src/images/Projects/mapty.png"
+                      alt="Mapty"
+                      loading="lazy"
+                    />
+                  </figure>
+
+                  <h3 class="project-title">Mapty</h3>
+                  <p class="project-category">data analysis</p>
+                </a>
+              </li>
+
+              <li
+                class="project-item active"
+                data-filter-item
+                data-category="design"
+              >
+                <a target="_blank" href="https://omnifood-elfawi.netlify.app/">
+                  <figure class="project-img">
+                    <div class="project-item-icon-box">
+                      <ion-icon name="eye-outline"></ion-icon>
+                    </div>
+
+                    <img
+                      src="src/images/Projects/Omnifood.png"
+                      alt="Omnifood"
+                      loading="lazy"
+                    />
+                  </figure>
+
+                  <h3 class="project-title">Omnifood</h3>
+                  <p class="project-category">Applications</p>
+                </a>
+              </li>
+
+              <li
+                class="project-item active"
+                data-filter-item
+                data-category="design"
+              >
+                <a target="_blank" href="https://dice-game-elfawi.netlify.app/">
+                  <figure class="project-img">
+                    <div class="project-item-icon-box">
+                      <ion-icon name="eye-outline"></ion-icon>
+                    </div>
+
+                    <img
+                      src="src/images/Projects/Dice-Game.png"
+                      alt="dice game"
+                      loading="lazy"
+                    />
+                  </figure>
+
+                  <h3 class="project-title">Dice-Game</h3>
+                  <p class="project-category">data analysis</p>
+                </a>
+              </li>
+
+              <li
+                class="project-item active"
+                data-filter-item
+                data-category="data analysis"
+              >
+                <a
+                  target="_blank"
+                  href="https://elfawi.github.io/Fashion-website/"
+                >
+                  <figure class="project-img">
+                    <div class="project-item-icon-box">
+                      <ion-icon name="eye-outline"></ion-icon>
+                    </div>
+
+                    <img
+                      src="src/images/Projects/Fashion.png"
+                      alt="Fashion website"
+                      loading="lazy"
+                    />
+                  </figure>
+
+                  <h3 class="project-title">Rivo</h3>
+                  <p class="project-category">data analysis</p>
+                </a>
+              </li>
+
+              <li
+                class="project-item active"
+                data-filter-item
+                data-category="design"
+              >
+                <a target="_blank" href="https://trillo-elfawi.netlify.app/">
+                  <figure class="project-img">
+                    <div class="project-item-icon-box">
+                      <ion-icon name="eye-outline"></ion-icon>
+                    </div>
+                    <img
+                      src="src/images/Projects/trillo.png"
+                      alt="Trillo"
+                      loading="lazy"
+                    />
+                  </figure>
+
+                  <h3 class="project-title">Trillo</h3>
+                  <p class="project-category">design</p>
+                </a>
+              </li>
+
+              <li
+                class="project-item active"
+                data-filter-item
+                data-category="design"
+              >
+                <a target="_blank" href="https://nexter-elfawi.netlify.app/">
+                  <figure class="project-img">
+                    <div class="project-item-icon-box">
+                      <ion-icon name="eye-outline"></ion-icon>
+                    </div>
+
+                    <img
+                      src="src/images/Projects/Nexter.png"
+                      alt="Nexter"
+                      loading="lazy"
+                    />
+                  </figure>
+
+                  <h3 class="project-title">Nexter</h3>
+                  <p class="project-category">Applications</p>
+                </a>
+              </li>
+            </ul>
+          </section>
+        </article>
+
+
+        <!-- <article class="blog" data-page="blog">
+          <header>
+            <h2 class="h2 article-title">Blog</h2>
+          </header>
+
+          <section class="blog-posts">
+            <ul class="blog-posts-list">
+              <li class="blog-post-item">
+                <a href="#">
+                  <figure class="blog-banner-box">
+                    <img
+                      src="https://i.postimg.cc/DysCZrWs/blog-1.jpg"
+                      alt="Design conferences in 2024"
+                      loading="lazy"
+                    />
+                  </figure>
+
+                  <div class="blog-content">
+                    <div class="blog-meta">
+                      <p class="blog-category">Design</p>
+                      <span class="dot"></span>
+                      <time datetime="2024-02-23">Feb 23, 2024</time>
+                    </div>
+
+                    <h3 class="h3 blog-item-title">
+                      Design conferences in 2024
+                    </h3>
+                    <p class="blog-text">
+                      In 2024, several exciting design conferences are set to
+                      take place, offering opportunities for professionals and
+                      enthusiasts to connect, learn, and share innovative ideas.
+                    </p>
+                  </div>
+                </a>
+              </li>
+
+              <li class="blog-post-item">
+                <a href="#">
+                  <figure class="blog-banner-box">
+                    <img
+                      src="https://i.postimg.cc/QC7qFDMs/blog-2.jpg"
+                      alt="Best fonts every designer"
+                      loading="lazy"
+                    />
+                  </figure>
+
+                  <div class="blog-content">
+                    <div class="blog-meta">
+                      <p class="blog-category">Design</p>
+                      <span class="dot"></span>
+                      <time datetime="2024-01-29">Jan 29, 2024</time>
+                    </div>
+
+                    <h3 class="h3 blog-item-title">
+                      Best fonts every designer
+                    </h3>
+                    <p class="blog-text">
+                      When it comes to typography, choosing the right font is
+                      essential for effective design. In this article, I'll
+                      bring a brief overview of some of the best fonts that
+                      every designer should consider incorporating into their
+                      toolkit.
+                    </p>
+                  </div>
+                </a>
+              </li>
+
+              <li class="blog-post-item">
+                <a href="#">
+                  <figure class="blog-banner-box">
+                    <img
+                      src="https://i.postimg.cc/W1T71QcL/blog-3.jpg"
+                      alt="Design digest #80"
+                      loading="lazy"
+                    />
+                  </figure>
+
+                  <div class="blog-content">
+                    <div class="blog-meta">
+                      <p class="blog-category">Design</p>
+                      <span class="dot"></span>
+                      <time datetime="2023-12-20">Dec 20, 2023</time>
+                    </div>
+
+                    <h3 class="h3 blog-item-title">Design digest #80</h3>
+                    <p class="blog-text">
+                      Hello, my friends. In this Design Digest, I'll show you a
+                      curated collection of the latest trends, insights, and
+                      innovations in the design world. This edition highlights
+                      key themes and discussions that are shaping the future of
+                      design.
+                    </p>
+                  </div>
+                </a>
+              </li>
+
+              <li class="blog-post-item">
+                <a href="#">
+                  <figure class="blog-banner-box">
+                    <img
+                      src="https://i.postimg.cc/2S0n8yxh/blog-4.jpg"
+                      alt="2023 UI interactions"
+                      loading="lazy"
+                    />
+                  </figure>
+
+                  <div class="blog-content">
+                    <div class="blog-meta">
+                      <p class="blog-category">Design</p>
+                      <span class="dot"></span>
+                      <time datetime="2023-11-29">Nov 29, 2023</time>
+                    </div>
+
+                    <h3 class="h3 blog-item-title">2023 UI interactions</h3>
+                    <p class="blog-text">
+                      As we move into 2024, 2023 was marked by the rapidly
+                      evolution of the landscape of UI interactions, driven by
+                      advancements in technology and user expectations. Dive
+                      with me in this text to see the main areas changed in this
+                      year.
+                    </p>
+                  </div>
+                </a>
+              </li>
+
+              <li class="blog-post-item">
+                <a href="#">
+                  <figure class="blog-banner-box">
+                    <img
+                      src="https://i.postimg.cc/YCCmVkw9/blog-5.jpg"
+                      alt="The forgotten art of spacing"
+                      loading="lazy"
+                    />
+                  </figure>
+
+                  <div class="blog-content">
+                    <div class="blog-meta">
+                      <p class="blog-category">Design</p>
+                      <span class="dot"></span>
+                      <time datetime="2023-11-12">Nov 12, 2023</time>
+                    </div>
+
+                    <h3 class="h3 blog-item-title">
+                      The forgotten art of spacing
+                    </h3>
+                    <p class="blog-text">
+                      In the realm of design, spacing is often an overlooked yet
+                      crucial element that can significantly impact the overall
+                      aesthetic and functionality of a composition. This post
+                      will emphasize the importance of white space, margins, and
+                      padding in creating visually appealing and effective
+                      designs.
+                    </p>
+                  </div>
+                </a>
+              </li>
+
+              <li class="blog-post-item">
+                <a href="#">
+                  <figure class="blog-banner-box">
+                    <img
+                      src="https://i.postimg.cc/zBCBvP16/blog-6.jpg"
+                      alt="Design digest #79"
+                      loading="lazy"
+                    />
+                  </figure>
+
+                  <div class="blog-content">
+                    <div class="blog-meta">
+                      <p class="blog-category">Design</p>
+                      <span class="dot"></span>
+                      <time datetime="2023-10-20">Oct 20, 2023</time>
+                    </div>
+
+                    <h3 class="h3 blog-item-title">Design digest #79</h3>
+                    <p class="blog-text">
+                      Hi, my friends. In this Design Digest I'll focus in the
+                      tools and resources that we use daily in our projects.
+                      Also, I'll include examples of software recommendations,
+                      online courses, and design communities that foster
+                      collaboration and learning.
+                    </p>
+                  </div>
+                </a>
+              </li>
+            </ul>
+          </section>
+        </article> -->
+
+        <article class="contact" data-page="contact">
+          <header>
+            <h2 class="h2 article-title">Contact</h2>
+          </header>
+
+          <section class="mapbox" data-mapbox>
+            <figure>
+              <iframe 
+              src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d4885.952935121944!2d31.131424247403242!3d30.01130176107383!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x1458459a7ef14b79%3A0xfceb752dcfcba8fa!2z2KfZhNis2YrYstmH!5e0!3m2!1sen!2seg!4v1755613287348!5m2!1sen!2seg" 
+              width="600" 
+              height="450" 
+              style="border:0;" 
+              allowfullscreen="" 
+              loading="lazy" 
+              referrerpolicy="no-referrer-when-downgrade">
+            </iframe>
+            </figure>
+          </section>
+
+          <section class="contact-form">
+            <h3 class="h3 form-title">Contact Form</h3>
+
+            <form class="form" data-form name="message-form" netlify>
+              <div class="input-wrapper">
+                <input
+                  type="text"
+                  name="fullname"
+                  class="form-input"
+                  placeholder="Full name"
+                  required
+                  data-form-input
+                />
+                <input
+                  type="email"
+                  name="email"
+                  class="form-input"
+                  placeholder="Email Address"
+                  required
+                  data-form-input
+                />
+              </div>
+
+              <textarea
+                name="message"
+                class="form-input"
+                placeholder="Your Message"
+                required
+                data-form-input=""
+              ></textarea>
+
+              <button class="form-btn" type="submit" disabled data-form-btn>
+                <ion-icon name="paper-plane"></ion-icon>
+                <span>Send Message</span>
+              </button>
+            </form>
+          </section>
+        </article>
+      </div>
+    </main>
+
+    <script src="src/main.js"></script>
+
+    <script
+      type="module"
+      src="https://unpkg.com/ionicons@7.1.0/dist/ionicons/ionicons.esm.js"
+    ></script>
+    <script
+      nomodule
+      src="https://unpkg.com/ionicons@7.1.0/dist/ionicons/ionicons.js"
+    ></script>
+  </body>
+</html>
